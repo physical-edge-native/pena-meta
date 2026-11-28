@@ -21,6 +21,9 @@
 4. **erg's tier 3 (acrobatic motion) stays an estimate only**, as decided on 2026-11-25 and 2026-11-27
    (`2026-11-27-robot-repository-roles.md`); confirmed again, no change.
 
+5. **erg's goals for 2027-02-21 are watched the same way** (added the same day): erg's goals issue
+   (physical-edge-native/erg#109) has dated milestones M1–M8; a milestone past its date is late.
+
 ## Reasons
 
 - The results presentation on 2027-02-21 has fixed commitments; delays are cheaper to handle when seen early.
