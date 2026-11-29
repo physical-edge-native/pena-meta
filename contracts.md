@@ -39,7 +39,7 @@ repository must pass before merging.
 | Copyright line in `LICENSE-MIT` | `Copyright (c) 2026 The Physical-Edge Native contributors` |
 | `CITATION.cff` license field | `Apache-2.0` with a comment that the work is dual-licensed (a list or `MIT OR Apache-2.0` breaks the Zenodo import) |
 | Repository names | units of the CGS system (dyne, barye, erg, poise, gauss) for projects; descriptive names for infrastructure |
-| User-facing documentation | English; internal working notes may be Japanese |
+| User-facing documentation | English, canonical. The website also in Japanese (all pages, `/ja/`); Dyne's getting started, concepts and Status and limits also in Japanese; each Japanese page names the English version it is based on ([decision](decisions/2026-11-29-japanese-pages.md)). Internal working notes may be Japanese |
 | Development flow | Issue → branch `<issue>-<short-english>` → pull request with `Closes #N` → CI green on Linux, macOS, Windows → merge |
 | Change log | fragments in `changelog.d/`; `CHANGELOG.md` is generated |
 | AI assistance | commits with agent-written code keep `Co-Authored-By:`; design records state that an AI assistant helped |
