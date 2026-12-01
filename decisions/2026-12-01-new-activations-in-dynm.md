@@ -39,6 +39,7 @@ Option 3: **fixed parameters only, staying at `.dynm` version 1.**
 
 ## What follows
 
-- dyne implements it under dyne#201 and updates the `.dynm` row of `contracts.md` (the version stays 1; the list of
-  activation codes grows) in the pull request that changes the format.
+- dyne implements it under dyne#201. Once the format change is merged in dyne, a separate pena-meta pull request
+  updates the `.dynm` row of `contracts.md` (the version stays 1; the list of activation codes grows), because one
+  pull request changes only one repository.
 - erg moves its pin in its own issue when it needs the new activations.
