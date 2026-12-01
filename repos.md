@@ -13,8 +13,8 @@ Last checked: 2026-11-25 (report `reports/2026-11-25.md`).
 | [poise](https://github.com/physical-edge-native/poise) | Can a soft robot body be used as part of the computation (physical reservoir computing) for control? | just started: README only; research and design only until February 2027 | — | gunjou-like |
 | [physical-edge-native.github.io](https://github.com/physical-edge-native/physical-edge-native.github.io) | The project website | live | — | gunjou-like |
 | [.github](https://github.com/physical-edge-native/.github) | Organization profile, shared issue templates, code of conduct | live | — | gunjou-like |
-| gal (to be created) | On a given task, what does each model architecture for physical AI gain and lose, by measurement and by theory? ([decision](decisions/2026-12-01-gal-architecture-evaluation.md)) | planned: research note and design until February 2027 | — | gunjou-like |
-| dyne-ros (to be created; name recommended) | Dyne's twin and devices seen and configured from ROS 2 ([decision](decisions/2026-12-01-ecosystem-extensions.md)) | planned | dyne | gunjou-like |
+| [gal](https://github.com/physical-edge-native/gal) | On a given task, what does each model architecture for physical AI gain and lose, by measurement and by theory? ([decision](decisions/2026-12-01-gal-architecture-evaluation.md)) | just started (created 2026-12-01): research note and design until February 2027 | — | gunjou-like |
+| [dyne-ros](https://github.com/physical-edge-native/dyne-ros) | Dyne's twin and devices seen and configured from ROS 2 ([decision](decisions/2026-12-01-ecosystem-extensions.md)) | just started (created 2026-12-01); not required by 2027-02-21 | dyne | gunjou-like |
 | [barye](https://github.com/physical-edge-native/barye) | (merged into dyne on 2026-11-16) | archived | — | — |
 | pena-meta | Cross-repository contracts and decisions | this repository | — | gunjou-like |
 

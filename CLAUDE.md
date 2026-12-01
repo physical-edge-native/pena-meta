@@ -19,6 +19,8 @@ issue を提案する。
 | dyne | `crates/dyne-wire`（VERSION、envelope、abi.rs）、`crates/mlp-core`（.dynm）、README・docs-site の Status and limits、CHANGELOG、CITATION.cff |
 | erg | `third_party/dyne` の固定コミット、`erg/dyne.py`、docs/design、README の Status、CI |
 | gauss, poise | README の Status、最初の issue があるか、ライセンス |
+| gal | README の Status、研究と設計だけか（2/21 まで実装しない）、ライセンス |
+| dyne-ros | README の Status、追っている dyne のコミット、dyne の約束ごとを変えていないか、ライセンス |
 | physical-edge-native.github.io | リポジトリの表、限界の記述、Dyne の結果の書き方 |
 | .github | 組織のプロフィールのリポジトリの一覧、行動規範 |
 
