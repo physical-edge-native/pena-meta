@@ -2,7 +2,8 @@
 
 - Date: 2026-12-02
 - Decided by: the maintainer. This record was written with an AI assistant.
-- Affects: gal (scope narrowed), two new repositories (field-prediction models, perception models), erg, gauss, dyne
+- Affects: gal (scope narrowed), two new repositories `stokes` (field-prediction models) and `phot` (perception models), erg, gauss, dyne
+- Issue: physical-edge-native/pena-meta#45
 - Supersedes: item 1 of `2026-12-01-gal-architecture-evaluation.md` as far as gal's scope is concerned
 
 ## Context
@@ -26,11 +27,13 @@ Gathering evidence for PENA's possible advantages (2026-12-02) showed three thin
 1. **gal is narrowed to evaluating model architectures for robot control.** "Physical sensing" is removed from gal's
    scope and README. gauss remains gal's first user.
 2. **A new repository evaluates models that predict physical fields** (heat, air, humidity, waves and vibration, as
-   Dyne does). The comparison of a swarm of local models with a small global model, and of replacing local models with
-   classical solvers where the field changes slowly, is built there, not in gal. Name: to be chosen by the maintainer.
+   Dyne does): **`stokes`**, named after the CGS unit of kinematic viscosity. The comparison of a swarm of local models
+   with a small global model, and of replacing local models with classical solvers where the field changes slowly, is
+   built there, not in gal.
 3. **A new repository evaluates perception models**: what a robot or a system needs to know about the state of a
    space (geometry, obstacles, objects, people, its own position), and how much of that computation can be done by
-   devices in the space and handed over, instead of being carried by the robot. Name: to be chosen by the maintainer.
+   devices in the space and handed over, instead of being carried by the robot: **`phot`**, named after the CGS unit of
+   illuminance.
 4. **erg's reference for cost and capability is a developable quadruped of the same size**, not a large commercial
    quadruped of another size and sensor set.
 
@@ -54,7 +57,7 @@ Gathering evidence for PENA's possible advantages (2026-12-02) showed three thin
 
 ## What follows
 
-- The maintainer chooses the two names and creates the repositories; `repos.md` gets their rows, and the website's
+- The maintainer creates `stokes` and `phot` (names chosen on 2026-12-02); `repos.md` gets their rows, and the website's
   repository table is updated through a proposal in the website repository (public wording is confirmed first).
 - gal's README and its scope record are rewritten for robot control only (public wording: proposed in a gal pull
   request for the maintainer).
