@@ -33,10 +33,14 @@ taken: a command counts as reached if, after 10 s without a fall, each component
 sideways, turn) is within 20 % of the commanded value, or within 20 % of the largest command for that component,
 whichever is larger.
 
+- Because no part of a command exceeds the largest command, this reading is in effect a **fixed tolerance** per part
+  (0.046 m/s forward, 0.024 m/s sideways, 0.16 rad/s turning), loose for small turns (found by gauss, gauss#61).
+  gauss reports it next to a relative reading (20 % of the commanded part, with a floor of 5 % of the largest
+  command) until erg answers.
 - This is **gauss's provisional reading, not erg's pass condition**. K3 against erg stays pending until erg has a
   central result evaluated the same way.
-- gauss asks erg, through a `cross-repo` issue, to adopt the reading or give its own; if erg's differs, gauss
-  recomputes (about 1 CPU hour).
+- The coordinator asked erg in a `cross-repo` issue (erg#163) to adopt the reading or give its own; gauss keeps its per-command
+  means, so erg's reading is a re-computation, not a re-run.
 
 ## 3. dyne-ros targets ROS 2 Jazzy, with the same tests on Lyrical
 
