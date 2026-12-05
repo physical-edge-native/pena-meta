@@ -3,7 +3,7 @@
 Interfaces and versions that more than one repository depends on. A change to any row is a
 cross-repository change: open a proposal here first (see README).
 
-Last checked: 2026-11-28 (erg moved its Dyne pin to `v0.2.0` in erg#91; the crates erg uses changed only their version numbers since `85a9efd`).
+Last checked: 2026-12-05 (the `.dynm` row follows dyne#234 and #235: new activation codes and the output clip, version still 1; the other rows stay at `v0.2.0` while erg is pinned there).
 
 ## Interfaces owned by dyne
 
@@ -12,7 +12,7 @@ Last checked: 2026-11-28 (erg moved its Dyne pin to `v0.2.0` in erg#91; the crat
 | Wire format for values exchanged between devices | `dyne/crates/dyne-wire` (`VERSION`) | **2** (24-byte header; no sequence number or CRC inside the format) | dyne, erg |
 | Envelope around the wire format on real radios | `dyne/crates/dyne-wire/src/envelope.rs` (`ENV_VERSION`) | **1** | dyne |
 | Solver interface (WebAssembly solver ABI: configuration keys, modes, faces, boundary kinds) | `dyne/crates/dyne-wire/src/abi.rs` | as of dyne `v0.2.0` (`2919654`) | dyne, erg |
-| Model file for learned solvers (`.dynm`) | `dyne/crates/mlp-core` (magic `DYNM`) | as of dyne `v0.2.0` (`2919654`) | dyne, erg |
+| Model file for learned solvers (`.dynm`) | `dyne/crates/mlp-core` (magic `DYNM`) | **1**, as of dyne `1e65917` (2026-12-03): activation codes 0–5 (4 = ELU with α = 1, 5 = LeakyReLU with α = 0.01, added under `decisions/2026-12-01-new-activations-in-dynm.md`) and an optional output clip (flag bit 1, a 16-byte record). Files without the new codes or the flag are unchanged and read as before; readers older than `b969b46` refuse files that use them | dyne, erg |
 | Learned-solver WebAssembly component | `dyne/crates/mlp-actor` | as of dyne `v0.2.0` (`2919654`) | dyne, erg |
 | Deterministic virtual network (loss, delay, partitions; seeded) | `dyne/crates/dyne-core` | as of dyne `v0.2.0` (`2919654`) | dyne, erg |
 | Rules for a device leaving and rejoining | dyne docs (`docs-site/concepts.md`) | two modes, chosen per run ([decision](decisions/2026-11-28-leaving-and-rejoining.md)): *wait and restore* (bit-exact with a fault-free run) and *continue and rejoin as new* (equals a simulator run with the same leave and join). Rejoin into the computation is **not yet** implemented on hardware (dyne #131) | dyne, erg |
