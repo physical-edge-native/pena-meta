@@ -72,7 +72,7 @@ central architecture; strong and weak results are both recorded.
   (for example NVIDIA PhysicsNeMo and preCICE) have a mechanism that guarantees stability; on the ESP32 devices on
   hand, the energy to send one bit against the number of computations that energy pays for on the device (a current
   meter is used only if the equipment lists have one; otherwise the maintainer is asked).
-- **gauss, gal, erg (c):** roles unchanged.
+- **gauss, gal, erg (c):** roles unchanged. (Replaced the same day by `2026-12-11-effect-studies-first-comparisons.md`: gauss starts an effect study, gal defines the measures first, erg unchanged.)
 
 ## Goals for December and January
 
