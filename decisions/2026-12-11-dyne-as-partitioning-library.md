@@ -42,7 +42,7 @@
    | e | phot leads |
 
 4. **The digital-twin implementation moves out of dyne now**, into a new repository whose name the maintainer
-   chooses. dyne is reworked to be easy to use as a library, from a user's point of view.
+   chooses. (Named **biot** on 2026-12-12: the CGS unit of electric current, like the other repositories' CGS names.) dyne is reworked to be easy to use as a library, from a user's point of view.
    - The firmware that runs Dyne on microcontrollers (`node-esp32`) stays in dyne.
    - The environment export (USD, MJCF) is a contract owned by dyne and used by erg. Moving its owner is proposed
      here first (see "What follows"). The frame (Z up) and the units (metres) do not change, so that erg's training is
@@ -105,7 +105,8 @@ The maintainer's. The internal notes behind them are not public.
 
 ## What follows
 
-- The maintainer chooses the new repository's name; it is created as `repos.md` asks ("Starting a new repository").
+- The maintainer chooses the new repository's name (**biot**, chosen 2026-12-12); it is created as `repos.md` asks
+  ("Starting a new repository"): this record states its question and why it leaves dyne, and the maintainer maintains it.
 - A proposal here moves the environment-export contract's owner from dyne to the new repository, frame and units
   unchanged; erg keeps its pinned dyne commit until it moves to the new repository in its own issue.
 - `repos.md` rows for dyne, stokes, phot and the new repository are proposed for the maintainer, and applied when the
