@@ -17,6 +17,7 @@ Last checked: 2026-12-05 (the `.dynm` row follows dyne#234 and #235: new activat
 | Deterministic virtual network (loss, delay, partitions; seeded) | `dyne/crates/dyne-core` | as of dyne `v0.2.0` (`2919654`) | dyne, erg |
 | Rules for a device leaving and rejoining | dyne docs (`docs-site/concepts.md`) | two modes, chosen per run ([decision](decisions/2026-11-28-leaving-and-rejoining.md)): *wait and restore* (bit-exact with a fault-free run) and *continue and rejoin as new* (equals a simulator run with the same leave and join). Rejoin into the computation is **not yet** implemented on hardware (dyne #131) | dyne, erg |
 | Environment export (room geometry for robot simulators: USD, MJCF) | dyne export tools | frame: Z up, units: metres, as of the dyne commit erg pins ([decision](decisions/2026-11-28-environment-export-contract.md)) | dyne, erg |
+| MQTT topics and messages between devices and the PC | dyne docs: `docs/2026-09-14-mqtt-control-plane.md` (control plane, JSON: `dyne/cfg/<id>`, `dyne/cfg/<id>/ack`, `dyne/ctl/all`, `dyne/ctl/<id>`, `dyne/node/<id>/status`, `field`, `sensor`, `rssi`, `rt`, `dyne/iface/<id>/residual`); `scripts/dyne_shape_msg.py` with `docs/2026-11-13-pc-pipeline-rl.md` (shape tile `dyne/node/<id>/shape`, binary `DSF1`); `docs/2026-11-13-firmware-nodes.md` (IMU samples `dyne/node/<id>/imu`, `sense` status, JSON) | as of dyne `66bc71f`: control-plane configuration `"ver": 1`, shape tile version byte 1, IMU messages unversioned ([proposal](https://github.com/physical-edge-native/pena-meta/issues/54)). The bridge adapts to these messages; Dyne does not change for it | dyne, dyne-ros |
 
 Dyne is not published on crates.io. Other repositories depend on it at a **fixed commit**.
 
@@ -26,6 +27,7 @@ Dyne is not published on crates.io. Other repositories depend on it at a **fixed
 |---|---|---|---|---|
 | erg | dyne | `v0.2.0` (`2919654`) | git submodule `third_party/dyne` | 2026-11-28 (erg#91) |
 | gauss | erg (robot model `models/quadruped.xml`) | `7c2f070` (merge of erg#67, body L1 model) | fetched by script, checked by SHA-256 ([decision](decisions/2026-11-28-gauss-uses-ergs-model.md)) | 2026-11-29 (gauss#48) |
+| dyne-ros | dyne (MQTT topics and messages; test messages generated with Dyne's scripts) | `66bc71f` | recorded in dyne-ros (`DYNE_COMMIT`); moving it is its own dyne-ros issue and pull request | 2026-12-13 ([proposal](https://github.com/physical-edge-native/pena-meta/issues/54)) |
 | poise | — | — | — | — |
 
 Rule: moving a pin is its own issue and pull request, and every bit-exact check in the dependent
