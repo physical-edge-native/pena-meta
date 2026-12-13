@@ -26,7 +26,7 @@ Dyne is not published on crates.io. Other repositories depend on it at a **fixed
 | Repository | Depends on | Pinned commit | How | Updated |
 |---|---|---|---|---|
 | erg | dyne | `v0.2.0` (`2919654`) | git submodule `third_party/dyne` | 2026-11-28 (erg#91) |
-| gauss | erg (robot model `models/quadruped.xml`) | `7c2f070` (merge of erg#67, body L1 model) | fetched by script, checked by SHA-256 ([decision](decisions/2026-11-28-gauss-uses-ergs-model.md)) | 2026-11-29 (gauss#48) |
+| gauss | erg (robot model `models/quadruped.xml`) | `a8655b5` (merge of erg#178, body L1 with battery holders; total mass 1.326 kg) | fetched by script, checked by SHA-256 ([decision](decisions/2026-11-28-gauss-uses-ergs-model.md)) | 2026-12-13 (gauss#74; the effect study gauss#66 used `7c2f070`) |
 | dyne-ros | dyne (MQTT topics and messages; test messages generated with Dyne's scripts) | `66bc71f` | recorded in dyne-ros (`DYNE_COMMIT`); moving it is its own dyne-ros issue and pull request | 2026-12-13 ([proposal](https://github.com/physical-edge-native/pena-meta/issues/54)) |
 | poise | — | — | — | — |
 
