@@ -29,7 +29,7 @@ Dyne is not published on crates.io. Other repositories depend on it at a **fixed
 | gauss | erg (robot model `models/quadruped.xml`) | `a8655b5` (merge of erg#178, body L1 with battery holders; total mass 1.326 kg) | fetched by script, checked by SHA-256 ([decision](decisions/2026-11-28-gauss-uses-ergs-model.md)) | 2026-12-13 (gauss#74; the effect study gauss#66 used `7c2f070`) |
 | dyne-ros | dyne (MQTT topics and messages; test messages generated with Dyne's scripts) | `66bc71f` | recorded in dyne-ros (`DYNE_COMMIT`); moving it is its own dyne-ros issue and pull request | 2026-12-13 ([proposal](https://github.com/physical-edge-native/pena-meta/issues/54)) |
 | stokes | dyne (`heat2d-actor`, `wave2d-actor`, read by `tools/dyne-dump-heat` and `tools/dyne-dump-wave` for check V9) | `7c90731` (after dyne#320, source terms) | Cargo git dependency, recorded in `tools/DYNE_REV`; V9 checks stokes's stencils against these bit for bit | 2026-12-14 (stokes#23, stokes#24) |
-| phot | dyne (the tutorial room's MJCF export, reproduced by `scripts/dyne_room.sh` and checked against Dyne's pinned CRC-32) | `32c54ce` (after dyne#352) | git submodule `third_party/dyne`; moving it is its own phot issue and pull request | 2026-12-14 (phot#26, phot#27) |
+| phot | dyne (the tutorial room's MJCF export, reproduced by `scripts/dyne_room.sh` and checked against Dyne's pinned CRC-32) | `6e93f01` (after dyne#371, moving sensors in dyne-sim2d) | git submodule `third_party/dyne`; moving it is its own phot issue and pull request | 2026-12-15 (phot#37, phot#38) |
 | poise | — | — | — | — |
 
 Rule: moving a pin is its own issue and pull request, and every bit-exact check in the dependent
