@@ -51,7 +51,7 @@ split. Together with this, the first figures for a research question: learned mo
 their physical neighbours.
 
 **G1, the main result: a room's 3D airflow, by a classical solver, without a GPU.**
-1. Scale: the computation's total state is larger than 6 GB, the GPU memory of a GTX 1060.
+1. Scale: the computation's total state is larger than 6 GB, the GPU memory of the GPU on hand (an NVIDIA GTX 1660 SUPER with 6 GB; first reported as a GTX 1060, corrected 2026-12-18).
 2. It runs to the end on a PC's CPU at hand, split into regions, with parallel runs and a work queue combined. The time
    taken is recorded; speed is not a condition.
 3. Bit-exactness:
