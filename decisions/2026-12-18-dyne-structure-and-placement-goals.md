@@ -95,11 +95,22 @@ their physical neighbours.
 - All central, all edge and shared can be evaluated and one chosen.
 - If an automatic decision is not reached, that is recorded as a limit.
 
-**What to cut first if time runs short, in order:**
+**G7, a small split training (added 2026-12-19 by the maintainer's decision on dyne#498).**
+- One small region-local model, shared by every region, is trained split over 1, 2, 4 and 8 CPUs, with the per-region
+  gradients summed in a fixed global order.
+- Pass condition: after N updates its parameters are bit-identical to one-machine training with the same data order
+  and grouping, pinned in CI on three operating systems.
+- Traffic and memory per device are reported, and the model's error against the classical solver is reported but is
+  not a condition.
+- Background: `2026-12-18-training-and-foundation-models.md`.
+- Cost: about 5–7 days of agent work. The automatic part of G5 (one command from ONNX) is delayed to make room.
+
+**What to cut first if time runs short, in order** (amended 2026-12-19 for G7):
 1. G6;
 2. the automatic part of G5;
-3. the ESP32 version of G2;
-4. G1 item 4's board count, from 16 to 8.
+3. G7;
+4. the ESP32 version of G2;
+5. G1 item 4's board count, from 16 to 8.
 
 G1 items 1–3 and G3's measurement are not cut.
 
