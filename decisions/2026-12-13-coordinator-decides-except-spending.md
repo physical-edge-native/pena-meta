@@ -20,6 +20,9 @@
    decides; the maintainer does the click), `contracts.md` and decision records, every repository's `CLAUDE.md`,
    releases, and merges of any pull request whose CI is green (code, CI, firmware, `CLAUDE.md` included).
    Repository agents ask with `needs-coordinator`; they use `needs-maintainer` only for item 1.
+   *Amended 2026-12-18:* public wording (repository descriptions and topics, website titles and descriptions, README
+   openings, outside-post drafts) is level 2 again; the maintainer confirms it first
+   ([`2026-12-18-public-wording-back-to-maintainer.md`](2026-12-18-public-wording-back-to-maintainer.md)).
 3. **The coordinator decides without waiting** and says what it decided, with the reason, in the issue or pull request.
    Important decisions get a record in `decisions/` (written by the coordinator, "decided by the coordinating agent
    under `2026-12-13-coordinator-decides-except-spending.md`"). The Maintainer inbox lists them under "Decided by the
