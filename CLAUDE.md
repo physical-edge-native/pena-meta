@@ -24,6 +24,7 @@ issue を提案する。
 | gal | README の Status、ロボットの制御だけに絞っているか（2026-12-02 決定）、研究と設計だけか（2/21 まで実装しない）、ライセンス |
 | dyne-ros | README の Status、追っている dyne のコミット、dyne の約束ごとを変えていないか、ライセンス |
 | stokes, phot | README の Status、研究と設計だけか（2/21 まで実装しない）、場の予測と認識の境目（pena-meta#45）、ライセンス |
+| biot | README の Status、追っている dyne のコミット（`DYNE_REV`）、dyne の約束ごとを変えていないか、ライセンス |
 | physical-edge-native.github.io | リポジトリの表、限界の記述、Dyne の結果の書き方 |
 | .github | 組織のプロフィールのリポジトリの一覧、行動規範 |
 

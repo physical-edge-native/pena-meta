@@ -30,6 +30,7 @@ Dyne is not published on crates.io. Other repositories depend on it at a **fixed
 | dyne-ros | dyne (MQTT topics and messages; test messages generated with Dyne's scripts) | `66bc71f` | recorded in dyne-ros (`DYNE_COMMIT`); moving it is its own dyne-ros issue and pull request | 2026-12-13 ([proposal](https://github.com/physical-edge-native/pena-meta/issues/54)) |
 | stokes | dyne (`heat2d-actor`, `wave2d-actor`, read by `tools/dyne-dump-heat` and `tools/dyne-dump-wave` for check V9) | `7c90731` (after dyne#320, source terms) | Cargo git dependency, recorded in `tools/DYNE_REV`; V9 checks stokes's stencils against these bit for bit | 2026-12-14 (stokes#23, stokes#24) |
 | phot | dyne (the tutorial room's MJCF export, reproduced by `scripts/dyne_room.sh` and checked against Dyne's pinned CRC-32) | `3e4dfb0` (after dyne#426, snapshots from the split field when a device leaves or fails) | git submodule `third_party/dyne`; moving it is its own phot issue and pull request | 2026-12-16 (phot#76, phot#77) |
+| biot | dyne (`dyne-core`, `dyne-wire`, `dyne-split` without threads or `mlp-core`) | `60671f2` (the commit biot was exported from, dyne#331) | Cargo git dependencies, recorded in `DYNE_REV`; moving it is its own biot pull request | 2026-12-18 (biot#1) |
 | poise | — | — | — | — |
 
 Rule: moving a pin is its own issue and pull request, and every bit-exact check in the dependent
