@@ -21,9 +21,9 @@ issue を提案する。
 | dyne | `crates/dyne-wire`（VERSION、envelope、abi.rs）、`crates/mlp-core`（.dynm）、README・docs-site の Status and limits、CHANGELOG、CITATION.cff |
 | erg | `third_party/dyne` の固定コミット、`erg/dyne.py`、docs/design、README の Status、CI |
 | gauss, poise | README の Status、最初の issue があるか、ライセンス |
-| gal | README の Status、ロボットの制御だけに絞っているか（2026-12-02 決定）、研究と設計だけか（2/21 まで実装しない）、ライセンス |
+| gal | README の Status、ロボットの制御だけに絞っているか（2026-12-02 決定）、ライセンス |
 | dyne-ros | README の Status、追っている dyne のコミット、dyne の約束ごとを変えていないか、ライセンス |
-| stokes, phot | README の Status、研究と設計だけか（2/21 まで実装しない）、場の予測と認識の境目（pena-meta#45）、ライセンス |
+| stokes, phot | README の Status、比較が Structure-Native Model の定義（`decisions/2027-01-01-structure-native-model.md`）に合っているか、場の予測と認識の境目（pena-meta#45）、ライセンス |
 | physical-edge-native.github.io | リポジトリの表、限界の記述、Dyne の結果の書き方 |
 | .github | 組織のプロフィールのリポジトリの一覧、行動規範 |
 
@@ -59,7 +59,7 @@ issue を提案する。
    - 表の「By 2/21」が下がった（likely → possible など）、または状態が7日以上変わっていない;
    - その目標を止めている判断（段階1・2）が、必要な時期（Issue に書かれた期限）を過ぎても決まっていない;
    - 予定した実機の日の前提（マージ・部品・ファーム）が、その日の3日前になっても整っていない;
-   - 1月末の機能の凍結（roadmap）に間に合わない見込みになった。
+   - 2027-02-21 の成果報告のデモの完成に間に合わない見込みになった（この日は動かさない。`decisions/2027-01-01-work-until-2027-01-04.md`）。
    遅れがなければ載せない。
 8. **外から見える文言**（リポジトリの説明・トピック、サイトの題と説明、README の冒頭、外部への投稿の文案）は、各エージェントが
    Issue に案を出して `needs-maintainer` を付ける。統括は受け箱に載せ、昼のセッションでユーザーに日本語で説明する。
