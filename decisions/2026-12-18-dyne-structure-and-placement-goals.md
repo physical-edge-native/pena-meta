@@ -7,6 +7,9 @@
   [`2026-12-13-dyne-twin-move-and-library-first.md`](2026-12-13-dyne-twin-move-and-library-first.md).
 - **Replaces:** the goal list of dyne#205 and the dated milestones of erg#109, as far as they differ from this record.
 
+> **2026-12-27:** the goals G1 to G7 in this record are retired. Dyne's progress is measured by the stages in
+> `2026-12-27-dyne-progress-by-stages.md`. The other decisions in this record stand.
+
 ## 1. What sits at the centre of Dyne's splitting
 
 In high-performance computing, where a computer sits has nothing to do with the problem's space. Under PENA, the problem's
