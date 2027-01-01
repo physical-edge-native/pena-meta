@@ -1,11 +1,11 @@
-# A solver may use up to nine links, by an optional export
+# Optional exports of a solver: up to nine links, and new input at every use
 
 - Date: 2027-01-01
 - Decided by: the coordinating agent (an AI assistant, Claude Code), under
   [2026-12-13-coordinator-decides-except-spending.md](2026-12-13-coordinator-decides-except-spending.md). The maintainer can
   overturn it.
 - Affects: dyne (solver interface); erg, phot, biot and dyne-ros only when they move the commit of dyne they pin
-- Proposal: physical-edge-native/dyne#594
+- Proposals: physical-edge-native/dyne#594 (links), physical-edge-native/dyne#608 (input)
 
 ## Background
 
@@ -21,7 +21,19 @@ inner part of a room divided in two directions is refused.
    a file with more than four links; it must not compute it wrongly.
 4. The message format does not change.
 
-## Why not five or eight
+## Second decision: new input at every use
+
+Small models on boards read their input from a file; a run with live sensors needs the newest values at every use.
+
+1. A solver that takes them exports `dyne_input_len() -> u32`, the number of values of one use, and
+   `dyne_input(k: u32, value: f64) -> i32`, called with all values in order from 0 before the first message of the use is read.
+   Result 0: taken; 1: refused, nothing changed.
+2. A solver without the two exports is loaded and called as before. The message format does not change.
+3. Values are what a device computed from its own sensors, not raw readings: raw data does not leave the device that measured it.
+
+Checked on simulated boards through the firmware's own C code (physical-edge-native/dyne#617), not yet on a real board.
+
+## Why nine links, not five or eight
 
 Five links fit today's fixed arrays but not diagonal neighbours in two dimensions. With one pool of memory shared by all links,
 nine cost about 0.3 KB in `split-actor` and `sn-actor` and 2 to 4 KB in the airflow solver (from the builds in
