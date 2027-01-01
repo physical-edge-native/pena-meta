@@ -10,6 +10,9 @@ repository term that uses the same word as a term here must mean the same thing,
 | English | 日本語 | Meaning |
 |---|---|---|
 | Physical-Edge Native Architecture (PENA) | Physical-Edge Native Architecture | The design for computing the physics of a space with the many small, heterogeneous devices placed in it, communicating only with neighbours, while large central models keep doing global reasoning |
+| Structure-Native Model | Structure-Native Model | A Physical AI model made of small models on real devices that exchange with their neighbours only, and exactly one global model that receives summaries and sends corrections; divided by the structure of what is computed matched with the devices. All four conditions of the [definition](decisions/2027-01-01-structure-native-model.md) must hold. Compared with central model architectures such as the transformer |
+| global model | 大域モデル | The one model of a Structure-Native Model that sees summaries of all small models and sends corrections to them |
+| small model (local model) | 小モデル（局所モデル） | A model on one device that exchanges with neighbouring small models and the global model only; a neural network or a physics solver |
 | region / patch | 区画 | The part of the space one device computes |
 | interface (between regions) | 界面 | The border between two neighbouring regions, where values are exchanged |
 | boundary (of the domain) | 境界 | The edge of the region the devices currently compute, including the edges of holes left by devices that have left. Boundary conditions close the computation there. When a PC joins temporarily to forecast, it only helps inside that region; the boundary does not move |
